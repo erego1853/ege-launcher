@@ -69,3 +69,8 @@ footer a { color: #fff; margin-right: 18px; }
   .feature.flip .text { order: 0; }
   fieldset span { padding: 10px 11px; }
 }
+.changes { border-top: 1px solid var(--cizgi); padding-block: 64px; }
+.changes ul { margin: 24px 0 0; padding-left: 1.2em; columns: 2; column-gap: 56px; }
+.changes li { break-inside: avoid; margin-bottom: 12px; }
+.after { max-width: 42em; margin-bottom: 24px; }
+@media (max-width: 860px) { .changes ul { columns: 1; } }
