@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ege Launcher</title>
+<meta name="description" content="Modrinth mod paketlerini tek tıkla kuran, profilli Minecraft launcher'ı. Windows için ücretsiz.">
+<link rel="icon" href="simge.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body data-time="day">
+<header class="scene"><canvas role="img" aria-label="Piksel çizim bir Ege adası: beyaz evler, serviler ve denizde bir yelkenli"></canvas></header>
+<main>
+  <section class="sea">
+    <div class="wrap top">
+      <div>
+        <h1>Ege Launcher</h1>
+        <p class="lead">Modrinth'teki mod paketini seçin, Kur'a basın, oynayın. Sürümü, modları ve ayarları launcher halleder.</p>
+      </div>
+      <div class="get">
+        <a class="download" href="https://github.com/erego1853/ege-launcher/releases/download/v1.2.0/Ege-Launcher-Kurulum-1.2.0.exe">Windows için indir</a>
+        <p>Sürüm 1.2.0, 113 MB, Windows 10 ve 11 (64 bit)</p>
+      </div>
+    </div>
+    <div class="wrap try">
+      <p>Yukarıdaki manzara launcher'ın içinden. Her profile ayrı bir ada çizilir, saatini ve havasını siz seçersiniz.</p>
+      <div class="controls">
+        <fieldset id="time"><legend>Adanın saati</legend>
+          <label><input type="radio" name="time" value="day"><span>Gündüz</span></label><label><input type="radio" name="time" value="dusk"><span>Gün batımı</span></label><label><input type="radio" name="time" value="night"><span>Gece</span></label>
+        </fieldset>
+        <fieldset id="weather"><legend>Hava</legend>
+          <label><input type="radio" name="weather" value="clear" checked><span>Açık</span></label><label><input type="radio" name="weather" value="snow"><span>Kar</span></label><label><input type="radio" name="weather" value="rain"><span>Yağmur</span></label><label><input type="radio" name="weather" value="petals"><span>Begonvil</span></label>
+        </fieldset>
+        <button type="button" id="another">Başka ada çiz</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap feature wide">
+    <div class="text">
+      <h2>Mod paketini bağlantısıyla kurun</h2>
+      <p>Paketin adını yazın ya da Modrinth bağlantısını yapıştırın. Her paket kendi profiline kurulur, öbür dünyalarınıza dokunmaz. Yeni sürümü çıkınca aynı yerden güncellersiniz.</p>
+    </div>
+    <img src="mod-paketleri.webp" width="1400" height="767" alt="Mod paketleri sayfası: arama kutusu, sürüm ve tür seçimleri, yanlarında Kur düğmesi olan paketler" loading="lazy">
+  </section>
+
+  <section class="wrap feature">
+    <div class="text">
+      <h2>Her sürüme ayrı profil</h2>
+      <p>26.2 ile 26.3'ü yan yana tutun. Modlar Modrinth ve CurseForge'dan, profilin sürümüne uygun olarak iner. Kaynak paketleri ve shader'lar da aynı ekrandan eklenir.</p>
+      <p>Dünyalarınızı yedekleyebilir, profili arkadaşınıza dosya olarak gönderebilirsiniz.</p>
+    </div>
+    <img src="profil.webp" width="1400" height="712" alt="Zeytin yeşili temalı bir profil sayfası, üstünde kar yağan bir ada manzarası" loading="lazy">
+  </section>
+
+  <section class="wrap feature flip">
+    <div class="text">
+      <h2>Oyun açılınca kenara çekilir</h2>
+      <p>Minecraft açıldığında launcher kapanır, belleği oyuna kalır. Oyundan çıkınca geri gelir.</p>
+      <p>Sekiz hazır tema, beş yazı tipi, kendi arka plan resminiz ve profile özel renklerle görünümü değiştirebilirsiniz.</p>
+    </div>
+    <img src="temalar.webp" width="1400" height="865" alt="Görünüm ayarları: Ege, Zeytinlik, Lavanta, Kumsal ve diğer hazır temalar" loading="lazy">
+  </section>
+
+  <section class="wrap install">
+    <h2>Kurulum</h2>
+    <ol>
+      <li><b>İndirdiğiniz dosyayı açın.</b> Windows bir uyarı gösterebilir, çünkü dosyada ücretli yayıncı imzası yok. Devam etmek için Ek bilgi'ye, sonra Yine de çalıştır'a basın.</li>
+      <li><b>Microsoft hesabınızla giriş yapın.</b> Hesapta Minecraft: Java Edition satın alınmış olmalı.</li>
+      <li><b>Bir mod paketi seçin ya da boş profil oluşturun.</b> İlk açılışta oyun dosyaları iner, büyük paketlerde birkaç dakika sürebilir.</li>
+    </ol>
+    <details><summary>Dosyanın SHA-256 özeti</summary><p>İndirdiğiniz dosyanın bozulmadığını bununla doğrulayabilirsiniz.</p><code>03903c3ff05abbf74f1706cc7dda908bbda35254237b76bd31bed5f3a91ab758</code></details>
+  </section>
+</main>
+<footer><div class="wrap"><p>Ege Launcher resmi bir Minecraft ürünü değildir, Mojang ya da Microsoft ile bağlantısı yoktur.</p><p><a href="https://github.com/erego1853/ege-launcher/releases">Tüm sürümler</a> <a href="yazi-tipi-lisanslari.txt">Yazı tipi lisansları</a></p></div></footer>
+<script src="island.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
